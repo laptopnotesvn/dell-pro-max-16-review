@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://laptopnotesvn.github.io/dell-pro-max-16-review/sitemap.xml
